@@ -1,0 +1,3 @@
+{"url": "https://store.example.com/acme-x100/123", "read_on": "2026-01-15", "author": "Example Store", "type": "vendor", "quote": "$349.99", "status": "read", "flagged": true}
+{"url": "https://reviews.example.org/speakers/acme-x100", "read_on": "2026-01-15", "author": "Example Reviews", "type": "blog", "quote": "well-balanced sound", "status": "read", "flagged": false}
+{"url": "https://forum.example.net/t/acme-x100-heat", "read_on": "2026-01-15", "author": "forum", "type": "forum", "quote": "snippet", "status": "snippet", "flagged": false}

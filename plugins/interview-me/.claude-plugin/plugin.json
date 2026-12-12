@@ -1,0 +1,17 @@
+{
+  "name": "interview-me",
+  "version": "1.0.0",
+  "description": "Interview the user one question at a time, each with a guess attached, until the real intent is clear, then confirm it explicitly. Only on explicit request.",
+  "author": {
+    "name": "legoliath"
+  },
+  "homepage": "https://github.com/legoliath/claude-plugins",
+  "repository": "https://github.com/legoliath/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "requirements",
+    "interview",
+    "intent",
+    "planning"
+  ]
+}

@@ -1,0 +1,3 @@
+#!/bin/sh
+# html2pdf: HTML to a printable PDF through headless Chrome (printable-pdf plugin).
+exec python3 "$(dirname "$0")/../skills/printable-pdf/scripts/html2pdf.py" "$@"

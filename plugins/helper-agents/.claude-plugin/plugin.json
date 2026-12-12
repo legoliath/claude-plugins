@@ -1,0 +1,17 @@
+{
+  "name": "helper-agents",
+  "version": "1.0.0",
+  "description": "Two cheaper subagents: a read-only researcher that reports dated, sourced facts, and an executor for precise, already-decided mechanical work.",
+  "author": {
+    "name": "legoliath"
+  },
+  "homepage": "https://github.com/legoliath/claude-plugins",
+  "repository": "https://github.com/legoliath/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "research",
+    "delegation"
+  ]
+}

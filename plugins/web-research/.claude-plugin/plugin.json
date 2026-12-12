@@ -1,0 +1,18 @@
+{
+  "name": "web-research",
+  "version": "1.0.0",
+  "description": "Multi-source web research with a source log, a reading ladder for pages that refuse, and a citation checker run before answering.",
+  "author": {
+    "name": "legoliath"
+  },
+  "homepage": "https://github.com/legoliath/claude-plugins",
+  "repository": "https://github.com/legoliath/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "web",
+    "citations",
+    "sources",
+    "comparison"
+  ]
+}

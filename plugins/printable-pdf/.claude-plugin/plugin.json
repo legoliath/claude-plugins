@@ -1,0 +1,18 @@
+{
+  "name": "printable-pdf",
+  "version": "1.0.0",
+  "description": "Print-ready PDFs from HTML through headless Chrome: Letter or A4, white background, ink-saving, page-break rules, with automatic checks and page previews. Adds the `html2pdf` command.",
+  "author": {
+    "name": "legoliath"
+  },
+  "homepage": "https://github.com/legoliath/claude-plugins",
+  "repository": "https://github.com/legoliath/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "pdf",
+    "print",
+    "html",
+    "chrome",
+    "layout"
+  ]
+}

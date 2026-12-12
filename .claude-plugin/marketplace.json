@@ -1,0 +1,95 @@
+{
+  "name": "legoliath",
+  "owner": {
+    "name": "legoliath"
+  },
+  "metadata": {
+    "description": "Small, dependency-light Claude Code plugins: tmux sessions, printable PDFs, intent interviews, sourced web research and helper agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tmux-runner",
+      "source": "./plugins/tmux-runner",
+      "description": "Run long commands in persistent tmux sessions (local or over SSH): start, wait for the real exit code, read new output, send keys, interrupt. Refuses to type into a busy session. Adds the `tm` command.",
+      "version": "1.0.0",
+      "author": {
+        "name": "legoliath"
+      },
+      "license": "MIT",
+      "keywords": [
+        "tmux",
+        "terminal",
+        "long-running",
+        "background",
+        "ssh"
+      ]
+    },
+    {
+      "name": "printable-pdf",
+      "source": "./plugins/printable-pdf",
+      "description": "Print-ready PDFs from HTML through headless Chrome: Letter or A4, white background, ink-saving, page-break rules, with automatic checks and page previews. Adds the `html2pdf` command.",
+      "version": "1.0.0",
+      "author": {
+        "name": "legoliath"
+      },
+      "license": "MIT",
+      "keywords": [
+        "pdf",
+        "print",
+        "html",
+        "chrome",
+        "layout"
+      ]
+    },
+    {
+      "name": "interview-me",
+      "source": "./plugins/interview-me",
+      "description": "Interview the user one question at a time, each with a guess attached, until the real intent is clear, then confirm it explicitly. Only on explicit request.",
+      "version": "1.0.0",
+      "author": {
+        "name": "legoliath"
+      },
+      "license": "MIT",
+      "keywords": [
+        "requirements",
+        "interview",
+        "intent",
+        "planning"
+      ]
+    },
+    {
+      "name": "web-research",
+      "source": "./plugins/web-research",
+      "description": "Multi-source web research with a source log, a reading ladder for pages that refuse, and a citation checker run before answering.",
+      "version": "1.0.0",
+      "author": {
+        "name": "legoliath"
+      },
+      "license": "MIT",
+      "keywords": [
+        "research",
+        "web",
+        "citations",
+        "sources",
+        "comparison"
+      ]
+    },
+    {
+      "name": "helper-agents",
+      "source": "./plugins/helper-agents",
+      "description": "Two cheaper subagents: a read-only researcher that reports dated, sourced facts, and an executor for precise, already-decided mechanical work.",
+      "version": "1.0.0",
+      "author": {
+        "name": "legoliath"
+      },
+      "license": "MIT",
+      "keywords": [
+        "agents",
+        "subagents",
+        "research",
+        "delegation"
+      ]
+    }
+  ]
+}
