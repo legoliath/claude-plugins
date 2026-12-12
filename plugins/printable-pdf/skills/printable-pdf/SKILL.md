@@ -22,8 +22,8 @@ layout (typography, tables, hierarchy) instead of rebuilding it element by eleme
 ## The flow
 
 1. Write an HTML file laid out for paper (see the conventions below).
-2. Run `html2pdf` on it (the plugin's `bin/`, on the Bash tool's PATH; outside Claude Code:
-   `python3 ${CLAUDE_SKILL_DIR}/scripts/html2pdf.py`).
+2. Run the converter on it. Below, `html2pdf` is short for
+   `python3 "${CLAUDE_SKILL_DIR}/scripts/html2pdf.py"`: type that full form in each Bash call.
 3. The script renders the PDF with Chrome and checks it with pypdf: page count, actual
    dimensions, extractable text. It refuses an empty PDF and flags a wrong format.
 4. Hand the file to the user (attach it where the client allows, otherwise give its path).

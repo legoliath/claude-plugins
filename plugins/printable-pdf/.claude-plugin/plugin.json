@@ -1,6 +1,6 @@
 {
   "name": "printable-pdf",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Print-ready PDFs from HTML through headless Chrome: Letter or A4, white background, ink-saving, page-break rules, with automatic checks and page previews. Adds the `html2pdf` command.",
   "author": {
     "name": "legoliath"

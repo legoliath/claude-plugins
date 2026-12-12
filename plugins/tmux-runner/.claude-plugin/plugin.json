@@ -1,6 +1,6 @@
 {
   "name": "tmux-runner",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Run long commands in persistent tmux sessions (local or over SSH): start, wait for the real exit code, read new output, send keys, interrupt. Refuses to type into a busy session. Adds the `tm` command.",
   "author": {
     "name": "legoliath"

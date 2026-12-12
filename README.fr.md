@@ -18,8 +18,8 @@ Par exemple `/plugin install tmux-runner@legoliath`.
 
 | Plugin | Rôle |
 |---|---|
-| [tmux-runner](plugins/tmux-runner) | Commandes longues dans des sessions tmux persistantes, en local ou par SSH : lancer, attendre le vrai code de sortie, lire la nouvelle sortie, envoyer des touches, interrompre. Refuse d'écrire dans une session occupée. Commande `tm`. |
-| [printable-pdf](plugins/printable-pdf) | PDF prêts à imprimer à partir de HTML, rendus par Chrome sans interface, avec conventions de mise en page, contrôles et aperçus. Commande `html2pdf`. |
+| [tmux-runner](plugins/tmux-runner) | Commandes longues dans des sessions tmux persistantes, en local ou par SSH : lancer, attendre le vrai code de sortie, lire la nouvelle sortie, envoyer des touches, interrompre. Refuse d'écrire dans une session occupée. |
+| [printable-pdf](plugins/printable-pdf) | PDF prêts à imprimer à partir de HTML, rendus par Chrome sans interface, avec conventions de mise en page, contrôles et aperçus. |
 | [interview-me](plugins/interview-me) | Sur demande, une entrevue une question à la fois, chacune avec une hypothèse, jusqu'à une intention claire et confirmée. Adapté de addyosmani/agent-skills (MIT). |
 | [web-research](plugins/web-research) | Recherche web à plusieurs sources : journal des sources, échelle de lecture quand une page refuse, contrôle des citations avant de répondre. |
 | [helper-agents](plugins/helper-agents) | Un sous-agent `researcher` en lecture seule et un sous-agent `executor` pour le travail mécanique précis, sur un modèle moins coûteux. |

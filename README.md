@@ -18,8 +18,8 @@ For example `/plugin install tmux-runner@legoliath`. Install only the ones you w
 
 | Plugin | What it does |
 |---|---|
-| [tmux-runner](plugins/tmux-runner) | Long commands in persistent tmux sessions, locally or over SSH: run, wait for the real exit code, read new output, send keys, interrupt. Refuses to type into a busy session. Adds the `tm` command. |
-| [printable-pdf](plugins/printable-pdf) | Print-ready PDFs from HTML through headless Chrome, with layout conventions for paper, automatic checks and page previews. Adds the `html2pdf` command. |
+| [tmux-runner](plugins/tmux-runner) | Long commands in persistent tmux sessions, locally or over SSH: run, wait for the real exit code, read new output, send keys, interrupt. Refuses to type into a busy session. |
+| [printable-pdf](plugins/printable-pdf) | Print-ready PDFs from HTML through headless Chrome, with layout conventions for paper, automatic checks and page previews. |
 | [interview-me](plugins/interview-me) | On request, interviews you one question at a time, each with a guess, until your real intent is clear and confirmed. Adapted from addyosmani/agent-skills (MIT). |
 | [web-research](plugins/web-research) | Multi-source web research with a source log, a reading ladder for pages that refuse, and a citation checker run before answering. |
 | [helper-agents](plugins/helper-agents) | A read-only `researcher` subagent and an `executor` subagent for precise mechanical work, both on a cheaper model. |

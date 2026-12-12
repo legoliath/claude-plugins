@@ -8,7 +8,7 @@ What it adds:
 
 - the `printable-pdf` skill, with a CSS skeleton and layout conventions in
   `skills/printable-pdf/references/layout.md`;
-- the `html2pdf` command on the Bash tool's PATH:
+- the `html2pdf.py` script (called `html2pdf` in the skill), run by its path from the skill:
   `html2pdf doc.html doc.pdf [--format letter|a4|legal|a5] [--landscape] [--preview]`.
   It checks the page size, page count and extractable text, and `--preview` writes one PNG per
   page for a visual check.

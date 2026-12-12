@@ -8,7 +8,7 @@ at any time with `tmux attach -t NAME`.
 What it adds:
 
 - the `tmux-runner` skill (`skills/tmux-runner/SKILL.md`), which tells Claude when and how to use it;
-- the `tm` command on the Bash tool's PATH: `run`, `wait`, `capture --since`, `send`,
+- the `tm.py` script (called `tm` in the skill), run by its path from the skill: `run`, `wait`, `capture --since`, `send`,
   `interrupt`, `list`, `kill`, all with JSON output, plus `--host <ssh-alias>` for a remote machine.
 
 Safety: `tm run` refuses to type into a session whose terminal is held by something else (a

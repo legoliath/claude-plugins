@@ -29,7 +29,8 @@ are on it: then avoid sending keys without telling them.
 
 ## The verbs
 
-Everything goes through the `tm` command (the plugin's `bin/`, on the Bash tool's PATH).
+Everything goes through one script. Below, `tm` is short for `python3 "${CLAUDE_SKILL_DIR}/scripts/tm.py"`:
+type that full form in each Bash call (a shell alias would not survive between calls).
 Output is always JSON. Outside Claude Code (cron, another shell), call the script directly:
 `python3 ${CLAUDE_SKILL_DIR}/scripts/tm.py`.
 
