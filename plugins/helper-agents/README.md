@@ -3,6 +3,13 @@
 Two subagents that run on a mid-tier model (`sonnet`), so delegated work costs less than the
 main session:
 
+## Install
+
+```
+/plugin marketplace add legoliath/claude-plugins
+/plugin install helper-agents@legoliath
+```
+
 - **researcher**: read-only (no Write, Edit or Bash). Reads web pages, docs, changelogs and
   files, and reports facts with the address and date of every source, marks what it could not
   read as "not verified", shows disagreeing sources side by side, and falls back to a browser

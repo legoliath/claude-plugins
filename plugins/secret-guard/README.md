@@ -3,6 +3,13 @@
 A `PreToolUse` hook on `Bash` and `Read` that refuses calls which would print a secret, and tells
 Claude the safe form in the same message, so the next attempt is the right one.
 
+## Install
+
+```
+/plugin marketplace add legoliath/claude-plugins
+/plugin install secret-guard@legoliath
+```
+
 Refused:
 
 | Call | Safe form given |

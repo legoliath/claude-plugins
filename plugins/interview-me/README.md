@@ -5,6 +5,13 @@ question at a time, each with its own guess attached, until it can predict your 
 next three questions. It then restates your intent (outcome, user, why now, success,
 constraint, out of scope) and waits for an explicit yes before anything gets built.
 
+## Install
+
+```
+/plugin marketplace add legoliath/claude-plugins
+/plugin install interview-me@legoliath
+```
+
 This version only runs on explicit request; it never starts an interview on its own for a vague
 ask. The worked example, common rationalizations, red flags and checklist live in
 `skills/interview-me/references/details.md`, loaded only when needed.

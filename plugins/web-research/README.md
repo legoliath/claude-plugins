@@ -3,6 +3,13 @@
 A disciplined workflow for multi-source web research: comparing products or options, surveying
 a topic, preparing a decision.
 
+## Install
+
+```
+/plugin marketplace add legoliath/claude-plugins
+/plugin install web-research@legoliath
+```
+
 - Picks a level first: a single fact gets a direct search; a comparison gets parallel read-only
   subagents, one axis each; a broad topic gets a deep-research pass.
 - Logs every page in `sources.jsonl` while reading (address, date read, author, type, short exact

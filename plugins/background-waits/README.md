@@ -5,6 +5,13 @@ A `PreToolUse` hook on `Bash` that moves foreground waits to the background. Pol
 session: nothing else happens until they end. Measured over 30 days of real use: 761 such commands,
 about 405 minutes of idle waiting.
 
+## Install
+
+```
+/plugin marketplace add legoliath/claude-plugins
+/plugin install background-waits@legoliath
+```
+
 The hook does not refuse the command (a refusal costs a full turn to re-issue it). It returns the
 same command with `run_in_background: true` and tells Claude, in one line of context, that the end
 will arrive as a notification and that it should go on with other work. It sets no permission

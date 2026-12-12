@@ -4,6 +4,13 @@ A `PostToolUse` hook on `Bash` and `Read` that replaces secret values in the too
 Claude reads it. A rule such as "never print a secret" is not enough: leaks come from the
 convenient command that prints the whole object. This hook rewrites the output instead.
 
+## Install
+
+```
+/plugin marketplace add legoliath/claude-plugins
+/plugin install secret-redactor@legoliath
+```
+
 What it redacts:
 
 - `key: value` and `key=value` pairs whose key names a secret (password, passphrase, psk, secret,

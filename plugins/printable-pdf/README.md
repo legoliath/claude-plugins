@@ -4,6 +4,13 @@ Print-ready PDFs from HTML. Claude writes an HTML page laid out for paper (white
 serif body, page-break rules, greys that survive black-and-white printing) and renders it with
 headless Chrome, so the real print CSS (`@page`, `break-inside`, `print-color-adjust`) applies.
 
+## Install
+
+```
+/plugin marketplace add legoliath/claude-plugins
+/plugin install printable-pdf@legoliath
+```
+
 What it adds:
 
 - the `printable-pdf` skill, with a CSS skeleton and layout conventions in

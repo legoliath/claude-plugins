@@ -5,6 +5,13 @@ machine over SSH. Claude starts a command, goes on with other work, then comes b
 new output, wait for the real exit code, send a key or interrupt it. You can watch or take over
 at any time with `tmux attach -t NAME`.
 
+## Install
+
+```
+/plugin marketplace add legoliath/claude-plugins
+/plugin install tmux-runner@legoliath
+```
+
 What it adds:
 
 - the `tmux-runner` skill (`skills/tmux-runner/SKILL.md`), which tells Claude when and how to use it;

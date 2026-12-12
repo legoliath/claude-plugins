@@ -4,6 +4,13 @@ A `Stop` hook that re-reads Claude's final answer and sends it back once when it
 deterministic (regular expressions, no model): a trial with a small model as reviewer gave 33 false
 blocks out of 41.
 
+## Install
+
+```
+/plugin marketplace add legoliath/claude-plugins
+/plugin install proof-before-done@legoliath
+```
+
 Rules, judged on Claude's own words (quotations, inline code, code blocks and `>` lines are ignored):
 
 | Rule | Fires when the answer... |
