@@ -1,0 +1,17 @@
+{
+  "description": "secret-redactor: redact secrets from Bash and Read output before the model sees it.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash|Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -S \"${CLAUDE_PLUGIN_ROOT}/scripts/redact_secrets.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

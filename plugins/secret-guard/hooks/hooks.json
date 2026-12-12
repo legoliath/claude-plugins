@@ -1,0 +1,17 @@
+{
+  "description": "secret-guard: refuse Bash and Read calls that would print a secret, with the safe form.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -S \"${CLAUDE_PLUGIN_ROOT}/scripts/secret_guard.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

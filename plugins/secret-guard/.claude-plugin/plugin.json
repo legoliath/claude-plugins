@@ -1,0 +1,32 @@
+{
+  "name": "secret-guard",
+  "version": "1.0.0",
+  "description": "PreToolUse hook that refuses commands which would print a secret (Bitwarden CLI dumps, macOS keychain -w, echo $TOKEN, bare env, cat of .env, SSH keys or Home Assistant .storage) and gives the safe form. Pairs with secret-redactor.",
+  "author": {
+    "name": "legoliath"
+  },
+  "homepage": "https://github.com/legoliath/claude-plugins",
+  "repository": "https://github.com/legoliath/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "secrets",
+    "guard",
+    "hooks"
+  ],
+  "userConfig": {
+    "action": {
+      "type": "string",
+      "title": "Action",
+      "description": "What to do with a command that would print a secret: deny it, or ask you first.",
+      "options": ["deny", "ask"],
+      "default": "deny"
+    },
+    "extra_files": {
+      "type": "string",
+      "title": "Extra secret files",
+      "description": "Comma-separated regular expressions matching more file paths that must not be printed, for example vault\\.json,/private/.",
+      "default": ""
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "background-waits",
+  "version": "1.0.0",
+  "description": "PreToolUse hook that moves long sleeps and until/while polling loops to the background (run_in_background) instead of letting them freeze the session. Corrects the call, never refuses it.",
+  "author": {
+    "name": "legoliath"
+  },
+  "homepage": "https://github.com/legoliath/claude-plugins",
+  "repository": "https://github.com/legoliath/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "background",
+    "sleep",
+    "polling",
+    "hooks",
+    "productivity"
+  ],
+  "userConfig": {
+    "min_sleep_seconds": {
+      "type": "number",
+      "title": "Minimum sleep (seconds)",
+      "description": "A plain sleep this long or longer is moved to the background. Polling loops with sleep are always moved.",
+      "default": 10,
+      "min": 1
+    }
+  }
+}

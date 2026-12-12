@@ -23,10 +23,14 @@ Par exemple `/plugin install tmux-runner@legoliath`.
 | [interview-me](plugins/interview-me) | Sur demande, une entrevue une question à la fois, chacune avec une hypothèse, jusqu'à une intention claire et confirmée. Adapté de addyosmani/agent-skills (MIT). |
 | [web-research](plugins/web-research) | Recherche web à plusieurs sources : journal des sources, échelle de lecture quand une page refuse, contrôle des citations avant de répondre. |
 | [helper-agents](plugins/helper-agents) | Un sous-agent `researcher` en lecture seule et un sous-agent `executor` pour le travail mécanique précis, sur un modèle moins coûteux. |
+| [secret-redactor](plugins/secret-redactor) | Garde : remplace mots de passe, clés d'API, jetons et clés privées dans la sortie de Bash et Read avant que Claude la lise. |
+| [secret-guard](plugins/secret-guard) | Garde : refuse les commandes qui afficheraient un secret (vidage du gestionnaire de mots de passe, `echo $TOKEN`, `env` seul, `cat .env`…) et donne la forme sûre. |
+| [background-waits](plugins/background-waits) | Garde : passe en arrière-plan les longs `sleep` et les boucles d'attente `until`/`while` au lieu de figer la séance. |
+| [proof-before-done](plugins/proof-before-done) | Garde : renvoie une fois la réponse finale qui dit « fait » sans preuve, laisse un point non vérifié, demande la permission pour un travail réversible ou donne une adresse non cliquable. Anglais et français. |
 
 ## Prérequis
 
-- Python 3.9 ou plus récent (bibliothèque standard seulement).
+- Python 3.9 ou plus récent, appelé `python3` par les gardes (bibliothèque standard seulement).
 - `tmux` pour tmux-runner ; un accès SSH par clé pour son option `--host`.
 - Chrome, Chromium, Edge ou Brave pour printable-pdf. Facultatif : `pypdf` (contrôles),
   `pypdfium2` ou `pdftoppm` (aperçus).

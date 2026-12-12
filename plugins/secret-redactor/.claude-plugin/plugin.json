@@ -1,0 +1,25 @@
+{
+  "name": "secret-redactor",
+  "version": "1.0.0",
+  "description": "PostToolUse hook that replaces passwords, API keys, tokens, private keys and credential URLs in Bash and Read output before Claude reads them. Same output shape, never blocks.",
+  "author": {
+    "name": "legoliath"
+  },
+  "homepage": "https://github.com/legoliath/claude-plugins",
+  "repository": "https://github.com/legoliath/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "secrets",
+    "redaction",
+    "hooks"
+  ],
+  "userConfig": {
+    "placeholder": {
+      "type": "string",
+      "title": "Placeholder",
+      "description": "Text that replaces each secret value in tool output.",
+      "default": "[REDACTED]"
+    }
+  }
+}

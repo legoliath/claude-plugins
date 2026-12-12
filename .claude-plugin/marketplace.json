@@ -4,7 +4,7 @@
     "name": "legoliath"
   },
   "metadata": {
-    "description": "Small, dependency-light Claude Code plugins: tmux sessions, printable PDFs, intent interviews, sourced web research and helper agents.",
+    "description": "Small, dependency-light Claude Code plugins: tmux sessions, printable PDFs, intent interviews, sourced web research, helper agents, and hooks that guard secrets, background waits and unproven claims.",
     "version": "1.0.0"
   },
   "plugins": [
@@ -89,6 +89,71 @@
         "subagents",
         "research",
         "delegation"
+      ]
+    },
+    {
+      "name": "secret-redactor",
+      "source": "./plugins/secret-redactor",
+      "description": "PostToolUse hook that replaces passwords, API keys, tokens, private keys and credential URLs in Bash and Read output before Claude reads them. Same output shape, never blocks.",
+      "version": "1.0.0",
+      "author": {
+        "name": "legoliath"
+      },
+      "license": "MIT",
+      "keywords": [
+        "security",
+        "secrets",
+        "redaction",
+        "hooks"
+      ]
+    },
+    {
+      "name": "secret-guard",
+      "source": "./plugins/secret-guard",
+      "description": "PreToolUse hook that refuses commands which would print a secret (Bitwarden CLI dumps, macOS keychain -w, echo $TOKEN, bare env, cat of .env, SSH keys or Home Assistant .storage) and gives the safe form. Pairs with secret-redactor.",
+      "version": "1.0.0",
+      "author": {
+        "name": "legoliath"
+      },
+      "license": "MIT",
+      "keywords": [
+        "security",
+        "secrets",
+        "guard",
+        "hooks"
+      ]
+    },
+    {
+      "name": "background-waits",
+      "source": "./plugins/background-waits",
+      "description": "PreToolUse hook that moves long sleeps and until/while polling loops to the background (run_in_background) instead of letting them freeze the session. Corrects the call, never refuses it.",
+      "version": "1.0.0",
+      "author": {
+        "name": "legoliath"
+      },
+      "license": "MIT",
+      "keywords": [
+        "background",
+        "sleep",
+        "polling",
+        "hooks",
+        "productivity"
+      ]
+    },
+    {
+      "name": "proof-before-done",
+      "source": "./plugins/proof-before-done",
+      "description": "Stop hook that re-reads Claude's final answer and sends it back once when it says done without proof, leaves a point unverified without a reason, asks permission for reversible work, or gives addresses and products without links. Deterministic, English and French phrasings.",
+      "version": "1.0.0",
+      "author": {
+        "name": "legoliath"
+      },
+      "license": "MIT",
+      "keywords": [
+        "verification",
+        "quality",
+        "stop-hook",
+        "hooks"
       ]
     }
   ]

@@ -1,0 +1,38 @@
+{
+  "name": "proof-before-done",
+  "version": "1.0.0",
+  "description": "Stop hook that re-reads Claude's final answer and sends it back once when it says done without proof, leaves a point unverified without a reason, asks permission for reversible work, or gives addresses and products without links. Deterministic, English and French phrasings.",
+  "author": {
+    "name": "legoliath"
+  },
+  "homepage": "https://github.com/legoliath/claude-plugins",
+  "repository": "https://github.com/legoliath/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "verification",
+    "quality",
+    "stop-hook",
+    "hooks"
+  ],
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Which phrasings to look for in answers: en, fr, or both.",
+      "options": ["en", "fr", "both"],
+      "default": "en"
+    },
+    "disabled_rules": {
+      "type": "string",
+      "title": "Disabled rules",
+      "description": "Comma-separated rules to switch off: unverified, asks-go, done-bare, links. Empty keeps all four.",
+      "default": ""
+    },
+    "log_blocks": {
+      "type": "boolean",
+      "title": "Log blocks",
+      "description": "Append each block (rules and the last 200 characters of the answer) to blocks.jsonl in the plugin's data directory, to review how often each rule fires.",
+      "default": false
+    }
+  }
+}

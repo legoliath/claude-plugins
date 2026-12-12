@@ -1,0 +1,16 @@
+{
+  "description": "proof-before-done: send an answer back once when it claims a result without proof, asks permission for reversible work, leaves a point unverified, or gives bare web addresses.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -S \"${CLAUDE_PLUGIN_ROOT}/scripts/proof_before_done.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
